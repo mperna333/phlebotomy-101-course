@@ -1,0 +1,66 @@
+# Website Development Prompt: Phlebotomy 101 Online Course
+
+## Project Overview
+Create a professional, user-friendly website to host and sell my "Phlebotomy 101" online course. The site should establish credibility, clearly present course value, and facilitate easy enrollment and learning.
+
+## Target Audience
+- Healthcare workers seeking phlebotomy certification
+- Career changers entering healthcare
+- Students preparing for phlebotomy programs
+- Medical assistants expanding skills
+
+## Required Features
+
+### Homepage
+- Professional hero section with clear course value proposition
+- Course overview and learning outcomes
+- Instructor credentials and testimonials
+- Pricing and enrollment CTA
+
+### Course Pages
+- Detailed curriculum breakdown
+- Module descriptions and learning objectives
+- Sample lesson previews
+- Course duration and requirements
+
+### User Experience
+- Mobile-responsive design
+- Fast loading times
+- Intuitive navigation
+- Accessible design (WCAG compliant)
+
+### Technical Requirements
+- Learning Management System (LMS) integration
+- Secure payment processing
+- User registration and login
+- Progress tracking for students
+- Video hosting and streaming
+- Downloadable resources section
+
+### Content Management
+- Easy content updates
+- Blog section for phlebotomy tips/news
+- FAQ section
+- Contact forms
+
+## Design Preferences
+- Clean, medical/healthcare aesthetic
+- Professional color scheme (blues, whites, medical greens)
+- Trust-building elements (certifications, badges)
+- Clear typography for easy reading
+
+## Conversion Elements
+- Multiple enrollment opportunities
+- Skills improvement guarantee display
+- Course completion certificates
+- Student success stories
+- Clear pricing structure
+
+## Technical Stack Recommendations
+Specify your preferred platform (WordPress, custom build, course platforms like Teachable/Thinkific) and any specific integrations needed.
+
+## Success Metrics
+- Course enrollment rates
+- Student completion rates
+- User engagement time
+- Mobile usage analytics
